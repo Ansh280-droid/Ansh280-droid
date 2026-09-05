@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a second-year BCA student with a strong interest in programming and problem-solving.<br>I enjoy building projects, learning new technologies, and continuously improving my technical skills.<br><br>I have experience working with:<br><br>🐍 Python (NumPy, Pandas)<br><br>💻 C<br><br>⚡ C++<br><br>🔧 Git & GitHub
+I am a Final-year BCA student with a strong interest in programming and problem-solving.<br>I enjoy building projects, learning new technologies, and continuously improving my technical skills.<br><br>I have experience working with:<br><br>🐍 Python (NumPy, Pandas)<br><br>💻 C<br><br>⚡ C++<br><br>🔧 Git & GitHub
 
 
 ## 🌐 Socials:
